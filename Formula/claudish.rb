@@ -1,17 +1,17 @@
 class Claudish < Formula
   desc "Multi-model AI CLI - run Claude Code with any model"
   homepage "https://github.com/MadAppGang/claudish"
-  version "14.29.3"
+  version "14.30.0"
   license "MIT"
 
   on_arm do
-    url "https://github.com/MadAppGang/claudish/releases/download/v14.29.3/claudish-darwin-arm64"
-    sha256 "f8a29ae2eb5fed6d4498dda42167478f3a0e5a64581b12c9862e855823cf3879"
+    url "https://github.com/MadAppGang/claudish/releases/download/v14.30.0/claudish-darwin-arm64"
+    sha256 "b0ba36e6cc6fd8c40701e8bd0eed63b01453ea98f5f78b6b7809143962b0766e"
   end
 
   on_intel do
-    url "https://github.com/MadAppGang/claudish/releases/download/v14.29.3/claudish-darwin-x64"
-    sha256 "feb5fde711a20eea17c1a6e30df82af8679db3e4b8f19a887aa722272aca754f"
+    url "https://github.com/MadAppGang/claudish/releases/download/v14.30.0/claudish-darwin-x64"
+    sha256 "8f73908260867689c338df0dcb89bac6560133e57587722416ea08125f4e72bb"
   end
 
   def install
