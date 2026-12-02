@@ -6,25 +6,25 @@ cask "magmux" do
     end
   end
 
-  version "0.20.6"
+  version "0.20.7"
 
   on_macos do
     on_arm do
-      sha256 "7cf5a86da70d5e4c2921dc19e69d6cdb1d5be758c8c368fb21b71e9759b3c72e"
+      sha256 "2d8fe02b20c7edbd733e0e68f09252616e75d770084104ac15f7ba7a93b3693d"
       url "https://github.com/MadAppGang/magmux/releases/download/v#{version}/magmux_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a4d57cf3d481c87dd2dc6211d9692bdb0018b63a84d04d5af44894e8012ca916"
+      sha256 "3160b9eab980ba937418ec4add11a8d6b6765ac38fea3010b7f90fd825a74565"
       url "https://github.com/MadAppGang/magmux/releases/download/v#{version}/magmux_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "30d4ef35fdb38bc701795ed28a197bb7c67dd99b7625c7564ce0bc3aa4d7c101"
+      sha256 "d611266ee0474394e91dc96a722af4e3332b81abec20aa491d407513922992d2"
       url "https://github.com/MadAppGang/magmux/releases/download/v#{version}/magmux_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "74b6d0af8144b5b31f5d0ccc1dbf933bda1250572e91df9df87140a7e8173830"
+      sha256 "01458d88c8a4127cf5e28bf751fdcd2dac7bda812c6cef0e21a49858fa2e448f"
       url "https://github.com/MadAppGang/magmux/releases/download/v#{version}/magmux_linux_amd64.tar.gz"
     end
   end
