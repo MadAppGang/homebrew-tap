@@ -1,28 +1,28 @@
 class TmuxMcp < Formula
   desc "MCP server for agent-oriented tmux control with native process detection"
   homepage "https://github.com/MadAppGang/tmux-mcp"
-  version "2.3.0"
+  version "2.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/MadAppGang/tmux-mcp/releases/download/v2.3.0/tmux-mcp_darwin_arm64.tar.gz"
-      sha256 "2a3550632526b9dff6d540625f7b6885523d0390b976479f8f2c94515ef6e521"
+      url "https://github.com/MadAppGang/tmux-mcp/releases/download/v2.4.0/tmux-mcp_darwin_arm64.tar.gz"
+      sha256 "597675a65370fd2cf9f75c5d59dd47ad42c1a0cf0c16050b11bffa2053e21897"
     end
     on_intel do
-      url "https://github.com/MadAppGang/tmux-mcp/releases/download/v2.3.0/tmux-mcp_darwin_amd64.tar.gz"
-      sha256 "63599f5ea847c06176ea13fe53418e2adf06fe6ca03cdae1abd313767e480f5a"
+      url "https://github.com/MadAppGang/tmux-mcp/releases/download/v2.4.0/tmux-mcp_darwin_amd64.tar.gz"
+      sha256 "b6648e6456eba59e4fadc383cb72049c4c0fda1b9874d6a4c5c5014fe8a96922"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/MadAppGang/tmux-mcp/releases/download/v2.3.0/tmux-mcp_linux_arm64.tar.gz"
-      sha256 "bbdfffed8d82c903aadc23460b5971ad3efbf63c3289fdf60ad9de60c78593f3"
+      url "https://github.com/MadAppGang/tmux-mcp/releases/download/v2.4.0/tmux-mcp_linux_arm64.tar.gz"
+      sha256 "1674a59bf79e3e81c9968dd62edd97b5698f7359f0c378e58634994df68e54c9"
     end
     on_intel do
-      url "https://github.com/MadAppGang/tmux-mcp/releases/download/v2.3.0/tmux-mcp_linux_amd64.tar.gz"
-      sha256 "6fe9134a554c8d0e500a4bba1854c55ce8707617fb0abfdc9e881a564cced4c9"
+      url "https://github.com/MadAppGang/tmux-mcp/releases/download/v2.4.0/tmux-mcp_linux_amd64.tar.gz"
+      sha256 "bd3e5084e8ef34f36baa81f1028882d098bac959caf61a69e40347d29516a5ce"
     end
   end
 
