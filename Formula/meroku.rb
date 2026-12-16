@@ -1,33 +1,41 @@
 class Meroku < Formula
   desc "Easy infrastructure management"
   homepage "https://github.com/MadAppGang/meroku"
-  version "6.16.1"
+  version "6.17.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/MadAppGang/meroku/releases/download/v6.16.1/meroku_Darwin_x86_64.tar.gz"
-      sha256 "b36e3d0419a3a497e19cfc0a001e8564cc5825ee8c5c90104f7bf8fbcb35f450"
+      url "https://github.com/MadAppGang/meroku/releases/download/v6.17.0/meroku_Darwin_x86_64.tar.gz"
+      sha256 "3cf0306c89870d64d027eaf9f36aafcc743081a89c79b52019eadb13ce3b0a5c"
     end
     on_arm do
-      url "https://github.com/MadAppGang/meroku/releases/download/v6.16.1/meroku_Darwin_arm64.tar.gz"
-      sha256 "21d856787f50a94ca1736b654756fde39ea8a1e85d1c54cdcc14f6e2467968da"
+      url "https://github.com/MadAppGang/meroku/releases/download/v6.17.0/meroku_Darwin_arm64.tar.gz"
+      sha256 "a31e2db8daabba47b093825498de1ce46c24e893f5136e34fc717426ff590424"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/MadAppGang/meroku/releases/download/v6.16.1/meroku_Linux_x86_64.tar.gz"
-      sha256 "3fddf4506c2485fdfaab937631f855b44483605eabfb9a36f7d2245635323041"
+      url "https://github.com/MadAppGang/meroku/releases/download/v6.17.0/meroku_Linux_x86_64.tar.gz"
+      sha256 "4239a0e759544d73636a2083e5919c0348ec160374f0efd92b6c997709da6f59"
     end
     on_arm do
-      url "https://github.com/MadAppGang/meroku/releases/download/v6.16.1/meroku_Linux_arm64.tar.gz"
-      sha256 "b4dfeb89599a5d09ace76d17230b3a4586cc3c35ee121e202b692c89eaf39014"
+      url "https://github.com/MadAppGang/meroku/releases/download/v6.17.0/meroku_Linux_arm64.tar.gz"
+      sha256 "5d0d8ca89c477094befbd5c1f36db22509faf33288abf25b6bd94bb0c695a401"
     end
   end
 
   depends_on "terraform" => :optional
-  depends_on "opentofu" => :optional
+
+  def caveats
+    <<~CAVEATS
+      meroku downloads the Terraform version each environment needs, checks
+      HashiCorp's signature and checksum, and keeps it in its own cache.
+      You do not need to install Terraform. A terraform on your PATH is used
+      only when its version is exactly the one an environment needs.
+    CAVEATS
+  end
 
   def install
     bin.install Dir["meroku*"].first => "meroku"
