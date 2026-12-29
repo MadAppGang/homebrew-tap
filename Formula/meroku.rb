@@ -1,28 +1,28 @@
 class Meroku < Formula
   desc "Easy infrastructure management"
   homepage "https://github.com/MadAppGang/meroku"
-  version "6.18.1"
+  version "6.19.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/MadAppGang/meroku/releases/download/v6.18.1/meroku_Darwin_x86_64.tar.gz"
-      sha256 "dc76a544e67714e5c7cc3b4776f44a2a0d6f2be6451d614e7997aa79b1a66d8f"
+      url "https://github.com/MadAppGang/meroku/releases/download/v6.19.0/meroku_Darwin_x86_64.tar.gz"
+      sha256 "c97b5b76b438f2a16ea965e105a16ea96d003d45d902587d56422d5a38c2f1b0"
     end
     on_arm do
-      url "https://github.com/MadAppGang/meroku/releases/download/v6.18.1/meroku_Darwin_arm64.tar.gz"
-      sha256 "220118af54328f707480518ee665eb38a2af4af8d0ce4880f210e496144cd803"
+      url "https://github.com/MadAppGang/meroku/releases/download/v6.19.0/meroku_Darwin_arm64.tar.gz"
+      sha256 "ffa72444bf345d5200fe2593eea868e36d45c07c21f2d703bef1b10e227741d1"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/MadAppGang/meroku/releases/download/v6.18.1/meroku_Linux_x86_64.tar.gz"
-      sha256 "283037dc21d6becb5bd6f3d79d690343a27e2c1a44fbee6d2feeec48ee699293"
+      url "https://github.com/MadAppGang/meroku/releases/download/v6.19.0/meroku_Linux_x86_64.tar.gz"
+      sha256 "359762d04cd1f0a26ec52ed471720420deab023f62089c16a11aaa5b736fc832"
     end
     on_arm do
-      url "https://github.com/MadAppGang/meroku/releases/download/v6.18.1/meroku_Linux_arm64.tar.gz"
-      sha256 "2efd7e1fc447e8ce7f014d123bb9f7178c299053d60da53a423cdba4bef9823a"
+      url "https://github.com/MadAppGang/meroku/releases/download/v6.19.0/meroku_Linux_arm64.tar.gz"
+      sha256 "09599bec9aad68bda917d070409730dbd4f97ddc80ad362d8a74c477f285fec2"
     end
   end
 
