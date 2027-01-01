@@ -6,25 +6,25 @@ cask "madbench" do
     end
   end
 
-  version "0.67.3"
+  version "0.67.4"
 
   on_macos do
     on_arm do
-      sha256 "c1cde0edd584f14d3fcd1ade28fd10b227a38bb989bb47b79284722d430bbc64"
+      sha256 "c3c6c55ca9d939706c81807e22a1f017e3e9274ed987b4c6cc7821b7e32acf76"
       url "https://github.com/MadAppGang/madbench-releases/releases/download/v#{version}/madbench_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "298663d17ce9b26008ee9cb801a23f6e83e4a897754cc685c3553d08fedf8ca3"
+      sha256 "f31678d8aa98a96e67fc3c76b2cbd4c4d49f98b4b5f2ddb9ab451bb16fa12607"
       url "https://github.com/MadAppGang/madbench-releases/releases/download/v#{version}/madbench_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "6227382f01006f81d7622e05eee723e4aa9934227362892c90646d3f6c24ad7c"
+      sha256 "ae7f844eeeb149612ae3e42fe9ed62854254a5af5af4de8f56d5d97f7be192e9"
       url "https://github.com/MadAppGang/madbench-releases/releases/download/v#{version}/madbench_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0dbe72a2c2a3b5a92c1858caeead73bc8031487f56ad7410e896185391ec7a7b"
+      sha256 "151ffa4bcc12081fbf5912bbf866f41c4452f9c1f83ce51673275872bfd97bbc"
       url "https://github.com/MadAppGang/madbench-releases/releases/download/v#{version}/madbench_linux_amd64.tar.gz"
     end
   end
